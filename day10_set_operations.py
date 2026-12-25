@@ -4,6 +4,7 @@ scanned = ["page_01.tif", "page_03.tif", "page_05.tif"]
 expected_set = set(expected)
 scanned_set = set(scanned)
 
+ 
 matched = expected_set & scanned_set
 missing = expected_set - scanned_set
 unexpected = scanned_set - expected_set
