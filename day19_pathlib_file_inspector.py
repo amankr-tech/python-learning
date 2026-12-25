@@ -49,5 +49,6 @@ for item in raw_files:
     print(f"  Backup To: {info['backup']}")
     print(f"  Exists   : {info['exists']}\n")
 
+
 print("=== Summary ===")
 print(f"PDF Document: {pdf_count} | TIFF Image: {tiff_count} | Other / No Extension: {other_count}")
